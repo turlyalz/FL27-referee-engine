@@ -24,21 +24,22 @@ REQUIREMENTS
 INSTALL
 -------
 1. Close the game and Sider.
-2. Back up your sider.ini.
-3. Copy the SiderAddons folder from this download into your game folder, merging it
-   with your own SiderAddons folder.
-   Updating? Keep your own referee_engine\config.ini.
-4. In sider.ini make sure these lines are set:
+2. Extract the whole zip into its own folder (not into the game folder).
+3. Double-click Install.cmd and type or paste your game folder.
+
+The installer checks your game build, copies the files, keeps your settings if you
+already have them, backs up sider.ini and adds the module to it.
+
+By hand instead: copy the SiderAddons folder into your game folder (keep your own
+referee_engine\config.ini), then in SiderAddons\sider.ini set
 
       lua.enabled = 1
       luajit.ext.enabled = 1
       overlay.enabled = 1
 
-   and add this line after your other lua.module lines:
+and add this line after your other lua.module lines:
 
       lua.module = "referee_engine.lua"
-
-5. Start Sider, then the game.
 
 A new install changes nothing: every rule starts as the game's own.
 
@@ -84,7 +85,8 @@ KNOWN LIMITS (this is a beta)
 
 UNINSTALL
 ---------
-Remove the lua.module = "referee_engine.lua" line from sider.ini and restart.
+Double-click Uninstall.cmd, or remove the lua.module = "referee_engine.lua" line
+from sider.ini. Restart the game.
 
 
 REPORTING A PROBLEM
