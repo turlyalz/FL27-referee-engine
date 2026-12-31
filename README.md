@@ -19,7 +19,8 @@ and changes nothing on any other build.
 
 ## Install
 
-1. **Download:** on this page click **Code**, then **Download ZIP**.
+1. **Download** `FL27-Referee-Engine-v0.12.0-beta.zip` from the
+   [Releases page](https://github.com/turlyalz/FL27-referee-engine/releases).
 2. **Extract** the whole zip into its own folder, for example on your desktop. Do not run
    it from inside the zip, and do not extract it into the game folder.
 3. **Close** the game and Sider.
