@@ -54,7 +54,7 @@ if ($Uninstall) {
 }
 
 if (-not $SkipExeCheck -and $Supported -notcontains (Get-FileHash -LiteralPath $Exe -Algorithm SHA256).Hash) {
-    Stop-WithMessage "This FL_2027.exe is not a supported build. Nothing was changed. See README.txt."
+    Stop-WithMessage "This FL_2027.exe is not a supported build. Nothing was changed. See README.md."
 }
 
 $Source = Join-Path $PSScriptRoot "SiderAddons"
