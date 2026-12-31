@@ -5,6 +5,22 @@ A Sider module for Football Life 2027. **For offline play only.**
 Change how the referee behaves: offside, fouls, penalties, cards, second yellows,
 advantage and free kick direction. For both teams, one side, you or the CPU.
 
+## What you can do
+
+- **Play without cards**, or make every foul that gets a card decision a yellow or a red.
+- **Change how harsh the referee is.** `strict` moves each decision one step up (foul to
+  yellow, yellow to red). `lenient` moves it one step down.
+- **Let the game flow.** Switch off fouls or penalties completely, or cancel only a share
+  of them.
+- **Keep players on the pitch** by turning off second yellow dismissals.
+- **Turn off advantage** for ordinary fouls.
+- **Make the referee unpredictable** with random cards, or give some free kicks to the
+  other team. Free kicks in the defensive box can be protected.
+- **Play without offside** (experimental).
+- **Favour one side.** Apply a rule only to you, the CPU, the home or the away team, or
+  give home and away their own settings, for example a harsh referee for the away team.
+- **Change it during a match** from the Sider overlay, without restarting.
+
 ## Requirements
 
 - Football Life 2027 with Sider 7 already working.
